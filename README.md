@@ -81,3 +81,8 @@ The project includes a pre-registered workflow `sample-code-review` that:
 - **Async Tools**: Fully leverage async/await for long-running tools.
 - **Streaming**: Add WebSocket support for real-time logs.
 - **Visualizer**: A frontend to visualize the graph execution.
+
+<p align="center">
+  <em>Driven by curiosity, purpose, and a love for beautifully-crafted code.</em><br>
+  <img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg" height="100">
+</p>

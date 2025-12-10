@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+venv/
+test_output.txt
+test_log.txt
+test_log_2.txt
+test_log_3.txt
+demo.py

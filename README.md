@@ -83,6 +83,6 @@ The project includes a pre-registered workflow `sample-code-review` that:
 - **Visualizer**: A frontend to visualize the graph execution.
 
 <p align="center">
-  <em>Driven by curiosity, purpose, and a love for beautifully-crafted code.</em><br>
+  <em>Made by Aniket.</em><br>
   <img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg" height="100">
 </p>
